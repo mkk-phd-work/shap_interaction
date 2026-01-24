@@ -1,0 +1,96 @@
+\documentclass[10pt]{article}
+
+\usepackage{times}
+\usepackage{amsmath,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{hyperref}
+
+\title{Conditional Aggregation of Local Interaction Explanations\\
+for Regime-Dependent Effects in Time Series}
+
+\author{
+Anonymous Author(s)\\
+Workshop Submission
+}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Interaction effects in time series forecasting models often arise only under
+specific temporal regimes, such as promotions or holidays. Unconditional global
+aggregation of interaction explanations can therefore obscure scientifically
+meaningful dependencies. We propose a conditional aggregation framework for local
+interaction explanations, enabling regime-aware summaries of cross-series effects
+in global forecasting models. Using synthetic VARX data with known interaction
+structure, we demonstrate that conditioning local Tree-SHAP interaction values on
+promotion regimes substantially improves recovery of true cannibalization effects
+compared to unconditional aggregation. Our results illustrate how aggregation
+choices critically affect interpretability in time series explainability.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+% Problem of aggregation in XAI
+% Regime-dependent interactions in time series
+% Contributions (conditional aggregation framework + evaluation)
+
+\section{Related Work}
+\label{sec:related}
+% Global vs local explainability
+% Feature interaction methods
+% Time series regimes and interpretability
+
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Synthetic Data and Forecasting Model}
+% VARX data generation
+% Global LightGBM forecasting model
+% Control series definition
+
+\subsection{Local Interaction Explanations}
+% Tree-SHAP interaction values
+% Local interaction notation
+
+\subsection{Conditional Aggregation}
+% Definition of regimes (promotion, weekend)
+% Conditional expectation of interactions
+% Comparison to unconditional aggregation
+
+\section{Experimental Setup}
+\label{sec:experiments}
+% Regime definitions
+% Aggregation strategies
+% Evaluation metrics (rank correlation, SNR, false positives)
+
+\section{Results}
+\label{sec:results}
+% Figure 1: Interaction magnitude under different aggregation schemes
+% Figure 2: Heatmap of recovered vs true interactions (conditional)
+% Figure 3: Failure case of unconditional aggregation
+
+\section{Discussion}
+\label{sec:discussion}
+% Why conditioning matters
+% When conditional aggregation is appropriate
+% Implications for practitioners
+
+\section{Limitations and Future Work}
+\label{sec:limitations}
+% Regime specification
+% Model dependence
+% Extension to learned or causal regimes
+
+\section{Conclusion}
+\label{sec:conclusion}
+% Summary and takeaways
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

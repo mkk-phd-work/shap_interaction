@@ -1,0 +1,93 @@
+\documentclass[10pt]{article}
+
+\usepackage{times}
+\usepackage{amsmath,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{hyperref}
+
+\title{Local Interaction Explanations for Transient Cross-Series Effects\\
+in Global Forecasting Models}
+
+\author{
+Anonymous Author(s)\\
+Workshop Submission
+}
+
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Feature interactions in time series forecasting models are often transient and
+regime-dependent, arising only under specific conditions such as promotions.
+Global aggregation of interaction importance can therefore suppress effects that
+are critical for decision-making. In this work, we study whether local interaction
+explanations can recover known cross-series effects in global forecasting models.
+Using synthetic data generated from a VARX process with explicit cannibalization
+effects, we train a global tree-based forecasting model and analyze local
+interaction attributions obtained via Tree-SHAP interaction values. We show that
+local explanations reliably capture promotion-induced cannibalization at relevant
+time points, while a non-interacting control series allows assessment of false
+positives. Our results highlight the necessity of local interaction analysis for
+understanding transient dependencies in multivariate forecasting systems.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+% Motivation: cannibalization, transient interactions
+% Limitations of global interaction importance
+% Contributions (3 bullets)
+
+\section{Related Work}
+\label{sec:related}
+% Time series explainability
+% Feature interaction explanations
+% Global forecasting models
+
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Synthetic Data Generation}
+% VARX formulation
+% Definition of cannibalization
+% Control series with no cross-series interactions
+
+\subsection{Global Forecasting Model}
+% LightGBM setup
+% Feature construction and global modeling
+
+\subsection{Local Interaction Explanations}
+% Tree-SHAP interaction values
+% Definition of local interaction at a time point
+
+\section{Experimental Setup}
+\label{sec:experiments}
+% Data generation parameters
+% Training protocol
+% Evaluation metrics (sign agreement, rank correlation, false positives)
+
+\section{Results}
+\label{sec:results}
+% Figure 1: Time series + promotion windows
+% Figure 2: Local interaction network at promotion time
+% Figure 3: Interaction magnitude distributions (true vs control)
+
+\section{Discussion and Limitations}
+\label{sec:discussion}
+% Interpretation of results
+% Why global aggregation fails
+% Practical implications
+% Limitations (model dependence, synthetic data)
+
+\section{Conclusion}
+\label{sec:conclusion}
+% Summary of findings
+% Outlook toward aggregation or causal extensions
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

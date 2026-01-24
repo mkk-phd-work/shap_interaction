@@ -1,0 +1,14 @@
+# Development requirements (alternative to pyproject extras)
+pandas>=2.2
+scikit-learn>=1.7.2
+lightgbm>=4.6.0
+jupyter>=2.0
+ipykernel>=7.1
+shapiq>=1.4.1
+skforecast>=0.18.0
+
+# dev tools
+pytest>=8.2
+black>=24.1
+pre-commit>=3.4
+ruff>=0.18
