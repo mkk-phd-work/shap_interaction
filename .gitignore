@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+*.pkl
+# Notebook data and plots
+notebooks/**/*.png
+notebooks/**/*.jpg
+notebooks/**/*.csv
+notebooks/**/*.pdf
+notebooks/**/*.json
+
