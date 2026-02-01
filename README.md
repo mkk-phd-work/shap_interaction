@@ -3,11 +3,20 @@
 Short project README. See the contributing and developer guides for how to work on this project.
 
 ## Contributing
-If you'd like to contribute, please read `CONTRIBUTING.md` and follow the `CODE_OF_CONDUCT.md`.
+If you'd like to contribute, please read [CONTRIBUTING.md](docs/CONTRIBUTING.md) and follow the [CODE_OF_CONDUCT.md](docs/CODE_OF_CONDUCT.md).
 
-- Developer guide: `docs/DEVELOPMENT.md`
-- Contributing rules: `CONTRIBUTING.md`
-- Code of Conduct: `CODE_OF_CONDUCT.md`
+- Developer guide: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)
+- Contributing rules: [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)
+- Code of Conduct: [docs/CODE_OF_CONDUCT.md](docs/CODE_OF_CONDUCT.md)
+
+## Documentation
+
+For the modularized codebase with 47 functions, type annotations, and 91 tests:
+- **Quick Start**: [docs/QUICKSTART.md](docs/QUICKSTART.md)
+- **Module Reference**: [docs/MODULE_STRUCTURE.md](docs/MODULE_STRUCTURE.md)
+- **Navigation Guide**: [docs/INDEX.md](docs/INDEX.md)
+- **Project Summary**: [docs/COMPLETION_SUMMARY.md](docs/COMPLETION_SUMMARY.md)
+- **Statistics**: [docs/PROJECT_STATISTICS.md](docs/PROJECT_STATISTICS.md)
 
 When opening issues or pull requests, use the templates in `.github/` to make reviews faster.
 
