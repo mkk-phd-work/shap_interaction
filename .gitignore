@@ -16,3 +16,6 @@ notebooks/**/*.csv
 notebooks/**/*.pdf
 notebooks/**/*.json
 
+# Large data files - download separately
+data/sample/m5-forecasting-accuracy/
+data/sample/demand-forecasting-kernels-only/
