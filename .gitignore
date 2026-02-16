@@ -9,6 +9,16 @@ wheels/
 # Virtual environments
 .venv
 *.pkl
+
+# # Local editor and agent artifacts
+# .vscode/
+# .github/agents/
+
+# Notebook checkpoints
+**/.ipynb_checkpoints/
+
+# MLflow runs (local artifacts)
+**/mlruns/
 # Notebook data and plots
 notebooks/**/*.png
 notebooks/**/*.jpg

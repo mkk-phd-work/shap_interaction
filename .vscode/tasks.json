@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start MLflow UI",
+			"type": "shell",
+			"command": "mlflow",
+			"args": [
+				"ui",
+				"--backend-store-uri",
+				"file:///E:/repos/shap_interaction/research/mlruns"
+			],
+			"isBackground": true
+		},
+		{
+			"label": "Start MLflow UI in .venv",
+			"type": "shell",
+			"command": "e:/repos/shap_interaction/.venv/Scripts/mlflow",
+			"args": [
+				"ui",
+				"--backend-store-uri",
+				"file:///E:/repos/shap_interaction/research/mlruns"
+			],
+			"isBackground": true
+		}
+	]
+}

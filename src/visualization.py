@@ -279,6 +279,7 @@ def plot_predictions_vs_actual_with_promos(
     test_data: pd.DataFrame,
     predictions_dict: Dict[str, npt.NDArray],
     target_cols: List[str],
+
 ) -> None:
     """
     Plot predictions vs actual values with promotional period shading.
@@ -318,7 +319,8 @@ def plot_predictions_vs_actual_with_promos(
         # Add actual values
         fig.add_trace(
             go.Scatter(
-                x=date_range, y=y_true,
+                x=test_data.index,
+                  y=y_true,
                 mode='lines+markers',
                 name='Actual',
                 line=dict(color='darkblue', width=2),
@@ -333,7 +335,8 @@ def plot_predictions_vs_actual_with_promos(
         # Add predicted values
         fig.add_trace(
             go.Scatter(
-                x=date_range, y=y_pred,
+                x=test_data.index,
+                  y=y_pred,
                 mode='lines+markers',
                 name='Predicted',
                 line=dict(color='orangered', width=2, dash='dash'),
